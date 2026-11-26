@@ -11,7 +11,7 @@ win.geometry("400x300")
 button_list = []
 
 counter = 1
-wait = 500
+wait = 1000
 score = 0
 current_button = []
 lives = 5
@@ -33,7 +33,6 @@ def highlight_button():
     global current_button
     current_button = [i, j]
     color = "white" if (i+j) % 2 == 1 else "black"
-
 
 
 
